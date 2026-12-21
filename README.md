@@ -1,56 +1,66 @@
 # Hi, I'm Tasaddaq Hussain 👋
 
-**Flutter Developer & AI App Engineer** · MS in Artificial Intelligence
+**Software Engineer | Flutter & AI-Powered Applications | MS in Artificial Intelligence**
 
-I take products from idea to live store listings — 5+ years, 30+ projects delivered, 6+ apps currently live on the App Store & Google Play. Top Rated on Upwork with a 100% Job Success Score.
+I build production-ready mobile applications and explore machine learning through applied research.
 
-I build AI-first mobile products, not chatbots bolted onto apps: LLM-powered features wired into real product loops, backed by clean Flutter architecture that survives v2.
+With 5+ years of software development experience, I have delivered applications for international clients across healthcare, travel, wellness and consumer technology.
 
----
+Alongside professional software engineering, I am developing my expertise in machine learning, scientific computing and research.
 
-## 🛠 What I work with
+## 🔬 Research & Academic Background
 
-**Flutter & Dart** — Riverpod, fpdart, go_router, clean architecture (MVVM/BLoC)
-**AI** — LLM integration, prompt & context engineering, RAG, AI agents
-**Backend** — Firebase, Supabase, FastAPI, REST APIs, Node.js
-**Ship it** — App Store & Google Play deployment, CI/CD (GitHub Actions, Codemagic, Fastlane), Flutter web admin panels
+- MS in Artificial Intelligence — The Islamia University of Bahawalpur
+- BS in Software Engineering — Riphah International University
+- Research focus: Deep learning for myocardial infarction classification using 12-lead ECG signals.
+- Current work: Improving experimental reproducibility, patient-independent evaluation and model reliability.
 
----
+## 🧠 Research Interests
 
-## 📱 Selected work
+- Machine Learning & Deep Learning
+- Biomedical Signal Processing
+- Computer Vision
+- Multimodal Artificial Intelligence
+- Applied AI Engineering
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| [Tertio](https://play.google.com/store/apps/details?id=com.synetexlabs.tertio) | AI wellness coach — an LLM plans your day, a coach keeps you on it | Live on Google Play |
-| [Prompt Canvas](https://github.com/tasaddaq-hussain/dreambrush) | Open-source AI image generation app — Flutter + Firebase, pluggable image API | MIT, open source |
-| [Walnut](https://www.findyourwalnut.com) | Emotional-wellness-led dating app — 2 years as lead Flutter dev, ~10K downloads | Live on iOS & Android |
-| [Bhagavad Gita](https://play.google.com/store/apps/details?id=com.gitainitiative.bhagavadgita) | Production auth rescue for an app with 50K+ users — OAuth root cause, ★5.0 client review | Live on Google Play |
-| [Trevola](https://play.google.com/store/apps/details?id=com.travel.gerapps) | Travel app that generates navigable routes of an *exact* requested distance (OSRM + custom optimisation loop) | Live on Google Play |
-| [Leisure Quiz](https://play.google.com/store/apps/details?id=com.gerapps.quiz_app) | Full exam-prep platform — quiz engine, stats, achievements, subscriptions | Live on both stores |
+## 🛠 Technical Expertise
 
-More case studies on my portfolio → **[tasaddaq.dev](https://tasaddaq.dev)**
+| Area | Technologies |
+|---|---|
+| Mobile Development | Flutter, Dart, Riverpod, BLoC |
+| Programming | Python, Dart, SQL |
+| Backend | Firebase, Supabase, FastAPI, REST APIs |
+| AI Applications | LLM Integration, RAG, AI Agents |
+| Scientific Computing | NumPy, Pandas |
+| Engineering | Git, GitHub Actions, CI/CD |
 
----
+## 📱 Selected Projects
 
-## ✍️ Writing
+| Project | Description |
+|---|---|
+| [Tertio](https://play.google.com/store/apps/details?id=com.synetexlabs.tertio) | AI-powered wellness coaching application |
+| [Prompt Canvas](https://github.com/tasaddaq-hussain/Prompt-Canvas) | Open-source AI image generation application |
+| [Walnut](https://www.findyourwalnut.com) | Relationship and emotional wellness platform |
+| [Trevola](https://play.google.com/store/apps/details?id=com.travel.gerapps) | Intelligent travel and route generation application |
 
-Notes on building AI apps that actually ship — [tasaddaq.dev/writing](https://tasaddaq.dev/writing)
+## 📚 Currently Working On
 
-- [Adding real AI features — not a chatbot bolted on](https://tasaddaq.dev/writing/real-ai-features)
-- [Generating a runnable route of exactly 42 km](https://tasaddaq.dev/writing/exact-distance-routes)
-- [Anatomy of a production-only auth failure](https://tasaddaq.dev/writing/google-signin-rescue)
+- Strengthening mathematical foundations for machine learning.
+- Developing reproducible machine learning pipelines.
+- Preparing my ECG research for scientific publication.
+- Building practical AI and machine learning projects.
 
----
+## 🏆 Professional Highlights
 
-## 📫 Reach me
+- Top Rated Freelancer on Upwork
+- 100% Job Success Score
+- $10K+ Freelance Earnings
+- 30+ Professional Projects Delivered
 
-- **Email:** tasaddaq588@gmail.com
-- **Portfolio:** [tasaddaq.dev](https://tasaddaq.dev)
-- **Upwork:** [Top Rated profile](https://www.upwork.com/freelancers/~01cc116c58efb0c527)
-- **LinkedIn:** [tasaddaq-hussain](https://www.linkedin.com/in/tasaddaq-hussain-99785621b)
+## 🌐 Connect With Me
 
-Message me your idea and I'll reply with the fastest realistic path to launch.
-
----
-
-<img src="https://github-readme-stats.vercel.app/api?username=tasaddaq-hussain&show_icons=true&title_color=C7572F&icon_color=E89B7E&text_color=FAF6EF&bg_color=1A1714&hide_border=true" alt="GitHub stats" />
+- [Personal Website](https://tasaddaqhussain.com)
+- [LinkedIn](https://www.linkedin.com/in/tasaddaq-hussain-99785621b)
+- [Upwork](https://www.upwork.com/freelancers/~01cc116c58efb0c527)
+- [X / Twitter](https://x.com/TasaddaqBuilds)
+- [Email](mailto:tasaddaq588@gmail.com)
